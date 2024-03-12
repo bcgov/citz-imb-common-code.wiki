@@ -1,38 +1,57 @@
-# Reasons for Not Using SSO Example Apps
+# Benefits of Using Our Custom NPM Packages for SSO Integration
 
-Our team has developed custom npm packages for integrating with the Single Sign-On (SSO) service in our React/Express applications, and decided not to use the provided example apps for the following reasons:
+In our continuous effort to enhance the security, efficiency, and maintainability of our React/Express applications, we've developed custom npm packages tailored for Common Hosted Single Sign-On ([CSS]) integration. These packages are crafted with the unique needs of our products in mind, with a focus on CITZ IMB products to start, and offering the following of advantages over using the provided [example apps].
 
-## Use of Environment Variables in Frontend
-- **Exposure to Browser**: We avoid using environment variables in our frontend applications to prevent exposing configuration details to the client-side.
-- **DevOps Complexity**: Integrating environment variables adds complexity for our DevOps team, which we prefer to avoid.
-- **Alternative Configuration**: Instead of using environment variables, we can securely provide configuration variables through an API endpoint if necessary.
+---
 
-## Standardization and Ease of Integration
-- **Consistent SSO Integration**: Our packages ensure a standardized way of integrating with SSO across all applications, simplifying onboarding and troubleshooting for developers.
-- **Simplified Authentication Setup**: Our packages reduce the time and effort required to set up authentication, offering a straightforward installation process compared to manual copying and pasting from example apps.
-- **Boilerplate Reduction**: Our packages abstract away repetitive boilerplate code needed for SSO integration, making our codebase cleaner and more maintainable.
+<br />
 
-## Control and Customization
-- **Centralized Authentication Control**: Our packages allow us to centrally manage how authentication is implemented across all projects within IMB.
-- **Reduced External Dependencies**: We aim to minimize reliance on external packages. Our solution allows for quicker fixes and customizations, unlike example apps that depend on libraries like passport, session, or keycloak adapters.
+## `Security and Configuration Management`
+IMB Developers and DevOps have decided not to use environment variables in our frontend applications for the following reasons:
 
-## Enhanced Features
-- Our packages provide additional functionalities not available or explicitly mentioned in the example apps, including:
+  - `Secure Configuration Handling`: Our approach circumvents the use of environment variables in the frontend, safeguarding against the inadvertent exposure of sensitive configuration details.
+  - `Streamlined DevOps Processes`: By eliminating the complexity associated with integrating environment variables, we offer a smoother experience for our DevOps team, enhancing operational efficiency.
+  - `Alternative Configuration Delivery`: Instead of using environment variables, we can securely provide configuration variables through an API endpoint if necessary.
 
-    ### React Package Features
-    - Customizable login and logout functions with parameters like identity provider hints.
-    - A utility function to check user roles.
-    - A convenient user data object and a normalized schema for data from different identity providers.
-    - Simplified methods for calling protected endpoints and integrating proxy passes.
-    - TypeScript types support.
-    - Automatic token refresh and a popup for re-login upon token expiration.
+<br />
 
-    ### Express Package Features
-    - Straightforward integration with Express applications.
-    - Additional options for events post-login and logout.
-    - Easy ways to protect routes behind authentication and authorization.
-    - A utility function to check user roles.
-    - A convenient user data object and a normalized schema for data from different identity providers.
-    - TypeScript types support.
+## `Streamlined Integration and Standardization`
+- `Uniform SSO Integration`: We ensure a consistent and standardized integration process across all applications, which simplifies the onboarding and troubleshooting process for developers.
+- `Effortless Authentication Setup`: The ease of installation our packages provide significantly reduces the time and effort required to set up authentication, avoiding the cumbersome process of manual integration.
+- `Minimized Boilerplate`: By abstracting repetitive code associated with SSO integration, our packages contribute to a cleaner and more maintainable codebase.
 
-These considerations led us to develop and utilize our custom npm packages for SSO integration in our React/Express applications, ensuring a more secure, standardized, and feature-rich implementation.
+<br />
+
+## `Customization and Control`
+- `Centralized Authentication Management`: Our solutions empower us to maintain centralized control over authentication mechanisms across all projects, ensuring consistency and reliability.
+- `Independence from External Dependencies`: By minimizing our reliance on external libraries, we ensure that our applications remain agile, with the ability to quickly adapt and customize features as needed.
+
+<br />
+
+## `Advanced Features and Capabilities`
+Our custom packages are not just about addressing the limitations of [example apps]; they're about pushing the boundaries of what's possible with SSO integration:
+
+  ### `For React Applications`
+  - `Intuitive Authentication Functions`: Our login and logout functions are designed for ease of use, providing a smooth authentication experience with support for identity provider hints.
+  - `Role-Based Access Utilities`: Easily check user roles within your application to manage access and permissions effectively.
+  - `Enhanced User Data Handling`: Access a well-structured user data object, offering a unified schema for data from various identity providers.
+  - `Simplified Protected Endpoint Integration`: Leverage simplified methods for interacting with protected endpoints, ensuring secure and efficient data access.
+  - `TypeScript Support`: Enjoy the benefits of TypeScript in your React applications, with types support for improved code quality and maintainability.
+  - `Seamless Token Management`: Automatic token refresh mechanisms and intuitive re-login prompts enhance the user experience and maintain session continuity.
+
+  ### `For Express Applications`
+  - `Effortless Express Integration`: Our package is designed for seamless compatibility with Express applications, ensuring a straightforward setup process.
+  - `Enhanced Authentication Events`: Gain additional control over the authentication flow with options for customizing post-login and logout events.
+  - `Secure Route Protection`: Easily secure routes with robust authentication and authorization checks, safeguarding your application's critical resources.
+  - `Role-Based Access Utilities`: Utilize convenient utilities for role checking, enabling granular access control within your Express applications.
+  - `Enhanced User Data Handling`: Access a well-structured user data object, offering a unified schema for data from various identity providers.
+  - `TypeScript Support`: Enjoy the benefits of TypeScript in your Express applications, with types support for improved code quality and maintainability.
+
+<br /><br />
+
+By adopting our custom npm packages for SSO integration, we're leveraging the unique advantages they bring to our React/Express applications. This approach allows us to harness a solution that is not only secure and efficient but also thoughtfully tailored to complement the specific needs and objectives of our projects.
+
+<!-- Reference links -->
+
+[CSS]: https://bcgov.github.io/sso-requests
+[example apps]: https://github.com/bcgov/keycloak-example-apps
