@@ -2,7 +2,7 @@
 
 Our team has developed custom npm packages for integrating with the Single Sign-On (SSO) service in our React/Express applications, and decided not to use the provided example apps for the following reasons:
 
-## Environment Variables Concerns
+## Use of Environment Variables in Frontend
 - **Exposure to Browser**: We avoid using environment variables in our frontend applications to prevent exposing configuration details to the client-side.
 - **DevOps Complexity**: Integrating environment variables adds complexity for our DevOps team, which we prefer to avoid.
 - **Alternative Configuration**: Instead of using environment variables, we can securely provide configuration variables through an API endpoint if necessary.
