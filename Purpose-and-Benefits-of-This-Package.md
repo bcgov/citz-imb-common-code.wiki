@@ -1,13 +1,15 @@
 # Why We Created This Package
 
-The CITZ IMB Common Code team identifies reusable code in the products we build, packages it up, and adds it to the npm registry. This makes us more efficient and improves the maintainability of our React/Express applications.  
+The CITZ IMB Common Code team identifies reusable code in the products we build, packages it up, and adds it to the npm registry.  
+This makes us more efficient and improves the maintainability of our React/Express applications.  
 
 We created these packages to integrate with the Common Hosted Single Sign-On ([CSS]) Service provided by the Office of the Chief Information Officer.
 
 <br />
 
 > [!IMPORTANT] 
-> These packages do not replicate the functionality of the CSS service. They integrate the service into our own applications to meet our unique needs.  
+> These packages do not replicate the functionality of the [CSS] service.  
+> They integrate the service into our own applications to meet our unique needs.  
 > The CITZ IMB Common Code team created and maintains these packages.  
 
 ---
