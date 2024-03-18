@@ -1,8 +1,22 @@
+# Why We Created This Package
+
+The CITZ IMB Common Code team identifies reusable code in the products we build, packages it up, and adds it to the npm registry. This makes us more efficient and improves the maintainability of our React/Express applications.  
+
+We created these packages to integrate with the Common Hosted Single Sign-On ([CSS]) Service provided by the Office of the Chief Information Officer.
+
+<br />
+
+> [!IMPORTANT] 
+> These packages do not replicate the functionality of the CSS service. They integrate the service into our own applications to meet our unique needs.  
+> The CITZ IMB Common Code team created and maintains these packages.  
+
+---
+
+<br />
+
 # Benefits of Using Our Custom NPM Packages for SSO Integration
 
 In our continuous effort to enhance the security, efficiency, and maintainability of our React/Express applications, we've developed custom npm packages tailored for Common Hosted Single Sign-On ([CSS]) integration. These packages are crafted with the unique needs of our products in mind, with a focus on CITZ IMB products to start, and offering the following advantages over using the provided [example apps].
-
----
 
 <br />
 
@@ -29,7 +43,7 @@ IMB Developers and DevOps have decided not to use environment variables in our f
 <br />
 
 ## `Advanced Features and Capabilities`
-Our custom packages are not just about addressing the limitations of [example apps]; they're about pushing the boundaries of what's possible with SSO integration:
+Our custom packages push the boundaries of what's possible with SSO integration:
 
   ### `For React Applications`
   - `Intuitive Authentication Functions`: Our login and logout functions are designed for ease of use, providing a smooth authentication experience with support for identity provider hints.
@@ -54,4 +68,3 @@ By adopting our custom npm packages for SSO integration, we're leveraging the un
 <!-- Reference links -->
 
 [CSS]: https://bcgov.github.io/sso-requests
-[example apps]: https://github.com/bcgov/keycloak-example-apps
