@@ -46,6 +46,9 @@ IMB Developers and DevOps have decided not to use environment variables in our f
 ## `Advanced Features and Capabilities`
 Our custom packages push the boundaries of what's possible with SSO integration:
 
+<br />
+
+[![React](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge)](React)
   ### `For React Applications`
   - `Intuitive Authentication Functions`: Our login and logout functions are designed for ease of use, providing a smooth authentication experience with support for identity provider hints.
   - `Role-Based Access Utilities`: Easily check user roles within your application to manage access and permissions effectively.
@@ -54,6 +57,9 @@ Our custom packages push the boundaries of what's possible with SSO integration:
   - `TypeScript Support`: Enjoy the benefits of TypeScript in your React applications, with types support for improved code quality and maintainability.
   - `Seamless Token Management`: Automatic token refresh mechanisms and intuitive re-login prompts enhance the user experience and maintain session continuity.
 
+<br />
+
+[![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)](Express)
   ### `For Express Applications`
   - `Effortless Express Integration`: Our package is designed for seamless compatibility with Express applications, ensuring a straightforward setup process.
   - `Enhanced Authentication Events`: Gain additional control over the authentication flow with options for customizing post-login and logout events.
