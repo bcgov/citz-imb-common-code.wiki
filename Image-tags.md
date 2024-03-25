@@ -2,6 +2,6 @@
 | Target | Latest Build Image Tag | Deployed Image Tag in DEV | Deployed Image Tag in TEST | Deployed Image Tag in PROD |
 |:------------:|:------------:|:------------:|:------------:|:------------:|
 | CoCo API | [83](https://github.com/bcgov/citz-imb-common-code/pull/83)<br>📅 `Mar 25, 2024` | [83](https://github.com/bcgov/citz-imb-common-code/pull/83)<br>📅 `Mar 25, 2024` | [83](https://github.com/bcgov/citz-imb-common-code/pull/83)<br>📅 `Mar 25, 2024` | 0 |
-| CoCo APP | [92](https://github.com/bcgov/citz-imb-common-code/pull/92)<br>📅 `Mar 25, 2024` | 0 | 0 | 0 |
+| CoCo APP | [92](https://github.com/bcgov/citz-imb-common-code/pull/92)<br>📅 `Mar 25, 2024` | [92](https://github.com/bcgov/citz-imb-common-code/pull/92)<br>📅 `Mar 25, 2024` | 0 | 0 |
 
 <!-- END_UPDATE_TABLE -->
