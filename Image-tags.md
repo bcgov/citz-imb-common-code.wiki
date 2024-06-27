@@ -1,7 +1,7 @@
 <!-- START_UPDATE_TABLE -->
 | Target | Latest Build Image Tag | Deployed Image Tag in DEV | Deployed Image Tag in TEST | Deployed Image Tag in PROD |
 |:------------:|:------------:|:------------:|:------------:|:------------:|
-| CoCo API | [296](https://github.com/bcgov/citz-imb-common-code/pull/296)<br>📅 `Jun 25, 2024` | [287](https://github.com/bcgov/citz-imb-common-code/pull/287)<br>📅 `Jun 18, 2024` | [196](https://github.com/bcgov/citz-imb-common-code/pull/196)<br>📅 `May 09, 2024` | [237](https://github.com/bcgov/citz-imb-common-code/pull/237)<br>📅 `May 21, 2024` |
+| CoCo API | [296](https://github.com/bcgov/citz-imb-common-code/pull/296)<br>📅 `Jun 27, 2024` | [287](https://github.com/bcgov/citz-imb-common-code/pull/287)<br>📅 `Jun 18, 2024` | [196](https://github.com/bcgov/citz-imb-common-code/pull/196)<br>📅 `May 09, 2024` | [237](https://github.com/bcgov/citz-imb-common-code/pull/237)<br>📅 `May 21, 2024` |
 | CoCo APP | [296](https://github.com/bcgov/citz-imb-common-code/pull/296)<br>📅 `Jun 27, 2024` | [288](https://github.com/bcgov/citz-imb-common-code/pull/288)<br>📅 `Jun 17, 2024` | [207](https://github.com/bcgov/citz-imb-common-code/pull/207)<br>📅 `May 13, 2024` | [288](https://github.com/bcgov/citz-imb-common-code/pull/288)<br>📅 `Jun 18, 2024` |
 
 <!-- END_UPDATE_TABLE -->
